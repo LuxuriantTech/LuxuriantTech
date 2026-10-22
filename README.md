@@ -1,11 +1,11 @@
 # Ardian Mehaj
 
-I am a junior software developer based in Brussels. I build backend and full-stack projects with
-Python, FastAPI, TypeScript, React and PostgreSQL.
+I study Computer Science at OPIT and am based in Brussels. My personal projects use Python,
+FastAPI, TypeScript, React and PostgreSQL. I use coding assistants for implementation,
+define the expected behaviour and review the results. I am looking for my first development
+role with code review and practical feedback.
 
-I like taking an unclear requirement, turning it into a small system, and proving what works with
-tests and readable documentation. The public projects below use synthetic data so they can be
-reviewed without exposing private information.
+The public projects below use synthetic data and document their limitations.
 
 ## Selected work
 
@@ -25,6 +25,12 @@ and reliability boundaries.
 
 - [Source](https://github.com/LuxuriantTech/software-engineering-portfolio)
 - [Live portfolio](https://ardian-mehaj-portfolio.vercel.app)
+
+## Education and certificates
+
+- BSc (Hons) Computer Science at OPIT, online, in progress since September 2026.
+- [IBM Data Science Professional Certificate](https://coursera.org/verify/professional-cert/N32U47MIOPT8), completed through Coursera on 21 October 2026.
+- [IBM RAG and Agentic AI Professional Certificate](https://coursera.org/verify/professional-cert/6US6D34EP5HH), completed through Coursera on 20 October 2026.
 
 ## Contact
 
