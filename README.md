@@ -18,7 +18,7 @@ and produces JSON and HTML reports. Unsupported inputs are rejected. The browser
 demo runs the same bounded comparison rules on editable JSON and YAML.
 
 - [Source and tests](https://github.com/LuxuriantTech/api-contract-guard)
-- [Try the comparison](https://ardian-mehaj-portfolio.vercel.app/projects/api-contract-guard/)
+- [Try the comparison](https://ardianmehaj.dev/projects/api-contract-guard/)
 
 ### ToolCall Replay
 
@@ -27,7 +27,7 @@ rule types without executing the tools. The browser walkthrough shows prepared
 results; the evaluator runs locally.
 
 - [Source and selected tests](https://github.com/LuxuriantTech/toolcall-replay)
-- [Inspect a trace](https://ardian-mehaj-portfolio.vercel.app/projects/toolcall-replay/)
+- [Inspect a trace](https://ardianmehaj.dev/projects/toolcall-replay/)
 
 ### Entity Resolution Workbench
 
@@ -35,7 +35,7 @@ A local Python matcher that returns MATCH, REVIEW or NO_MATCH with visible reaso
 The examples use synthetic records. Similarity scores are not accuracy claims.
 
 - [Source and selected tests](https://github.com/LuxuriantTech/entity-resolution-workbench)
-- [Inspect a record pair](https://ardian-mehaj-portfolio.vercel.app/projects/entity-resolution-workbench/)
+- [Inspect a record pair](https://ardianmehaj.dev/projects/entity-resolution-workbench/)
 
 ### EvidenceDesk
 
@@ -44,7 +44,7 @@ structured extraction and reproducible evaluation. Its independent v7 evaluation
 did not meet the target, and the negative result remains published.
 
 - [Source and technical notes](https://github.com/LuxuriantTech/evidencedesk)
-- [Portfolio walkthrough](https://ardian-mehaj-portfolio.vercel.app/projects/evidencedesk/)
+- [Portfolio walkthrough](https://ardianmehaj.dev/projects/evidencedesk/)
 
 ## Education and certificates
 
@@ -63,7 +63,7 @@ The certificates below were completed through Coursera.
 
 I'm looking for a junior role, remote from Belgium or with relocation to discuss.
 
-- [Portfolio](https://ardian-mehaj-portfolio.vercel.app/)
-- [CV in English](https://ardian-mehaj-portfolio.vercel.app/documents/Ardian_Mehaj_Public_CV_EN.pdf)
-- [CV in French](https://ardian-mehaj-portfolio.vercel.app/documents/Ardian_Mehaj_Public_CV_FR.pdf)
+- [Portfolio](https://ardianmehaj.dev/)
+- [CV in English](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_EN.pdf)
+- [CV in French](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_FR.pdf)
 - Email: mehajardian@gmail.com
