@@ -1,69 +1,29 @@
 # Ardian Mehaj
 
-I'm a Computer Science student at OPIT, based in Brussels and looking for my first
-Python, backend or applied AI role. I recently completed IBM's Data Science and
-RAG and Agentic AI Professional Certificates through Coursera.
+I live in Brussels and study Computer Science online at OPIT. I’m looking for my first backend or data engineering role.
 
-My personal projects use Python, FastAPI, TypeScript, React and PostgreSQL.
-I define the expected behaviour, use coding assistants for implementation and
-review the code, tests and results. I'm looking for a team where I can develop
-my programming skills through scoped tasks and code review.
+I set the expected behaviour and review the code, tests and results. I use AI coding assistants for implementation.
 
 ## Selected work
 
 ### API Contract Guard
 
-A local TypeScript CLI that compares five supported categories of OpenAPI changes
-and produces JSON and HTML reports. Unsupported inputs are rejected. The browser
-demo runs the same bounded comparison rules on editable JSON and YAML.
+Compare OpenAPI documents with TypeScript and Node.js. Select `GET /orders removed`, click **Compare contracts** and download the JSON report.
 
-- [Source and tests](https://github.com/LuxuriantTech/api-contract-guard)
-- [Try the comparison](https://ardianmehaj.dev/projects/api-contract-guard/)
+[Try the browser demo](https://ardianmehaj.dev/projects/api-contract-guard/) · [Read the source](https://github.com/LuxuriantTech/api-contract-guard)
 
-### ToolCall Replay
+### Retail Data Platform
 
-A local Python evaluator for synthetic tool-call traces. It checks seven supported
-rule types without executing the tools. The browser walkthrough shows prepared
-results; the evaluator runs locally.
+Choose `Essayer la papeterie` to find a stockout, a sale at a loss and an invalid row. The separate Python, PostgreSQL and dbt pipeline resumes an interrupted import.
 
-- [Source and selected tests](https://github.com/LuxuriantTech/toolcall-replay)
-- [Inspect a trace](https://ardianmehaj.dev/projects/toolcall-replay/)
-
-### Entity Resolution Workbench
-
-A local Python matcher that returns MATCH, REVIEW or NO_MATCH with visible reasons.
-The examples use synthetic records. Similarity scores are not accuracy claims.
-
-- [Source and selected tests](https://github.com/LuxuriantTech/entity-resolution-workbench)
-- [Inspect a record pair](https://ardianmehaj.dev/projects/entity-resolution-workbench/)
+[Try the browser demo](https://ardianmehaj.dev/projects/retail-data-platform/) · [Read the source](https://github.com/LuxuriantTech/retail-data-platform)
 
 ### EvidenceDesk
 
-A local document review prototype with asynchronous ingestion, cited answers,
-structured extraction and reproducible evaluation. Its independent v7 evaluation
-did not meet the target, and the negative result remains published.
+Check the citations from two versions of a Python and FastAPI prototype backed by PostgreSQL. In the recorded study, each version answered 2 of 18 answerable questions correctly with supporting citations.
 
-- [Source and technical notes](https://github.com/LuxuriantTech/evidencedesk)
-- [Portfolio walkthrough](https://ardianmehaj.dev/projects/evidencedesk/)
+[Examine the follow-up comparison](https://ardianmehaj.dev/projects/evidencedesk/#follow-up-evaluation) · [Read the source](https://github.com/LuxuriantTech/evidencedesk)
 
-## Education and certificates
+## Portfolio and contact
 
-BSc (Hons) Computer Science at OPIT, online, in progress since September 2026.
-The certificates below were completed through Coursera.
-
-| Certificate | Issuer | Issued |
-|---|---|---|
-| [IBM Data Science Professional Certificate](https://coursera.org/verify/professional-cert/N32U47MIOPT8) | IBM | 21 October 2026 |
-| [IBM RAG and Agentic AI Professional Certificate](https://coursera.org/verify/professional-cert/6US6D34EP5HH) | IBM | 20 October 2026 |
-| [HBR Guide to Generative AI for Managers Specialization](https://coursera.org/verify/specialization/L63FZRUUHWZO) | Harvard Business Review | 16 October 2026 |
-| [Strengthen Your Business Savvy Specialization](https://coursera.org/verify/specialization/8U4BHMJ3Q7OJ) | Harvard Business Review | 16 October 2026 |
-| [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/OHRKXV88PT8R) | Google | 13 May 2026 |
-
-## Contact
-
-I'm looking for a junior role, remote from Belgium or with relocation to discuss.
-
-- [Portfolio](https://ardianmehaj.dev/)
-- [CV in English](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_EN.pdf)
-- [CV in French](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_FR.pdf)
-- Email: mehajardian@gmail.com
+[Portfolio](https://ardianmehaj.dev/) · [CV in English](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_EN.pdf) · [CV en français](https://ardianmehaj.dev/documents/Ardian_Mehaj_Public_CV_FR.pdf) · [Email](mailto:mehajardian@gmail.com)
